@@ -20,10 +20,9 @@ Nothing on the site was made up. Where we did not have a fact, we wrote the page
 8. **Social profiles.** You have none yet. If you set up a LinkedIn profile or a business page, send us the link and we will add it to the footer.
 9. **Domain name.** You asked for wilkersonconsulting.com. Your form wrote it "Wilkersonconsulting.com". Web addresses ignore capital letters, so we used www.wilkersonconsulting.com. Right now that address shows a "this domain is for sale" page, which usually means it is **not** registered to you. Please confirm whether you own it. If not, it has to be bought (or another name chosen) before the site can go live. Every page is already set up for www.wilkersonconsulting.com.
 10. **Email.** The site shows RayFL1654@gmail.com on every page. Please confirm you are happy for it to be public. Once the domain is sorted, an address such as ray@wilkersonconsulting.com would look more established, and we can switch it.
-11. **Phone and texts.** (407) 488-7464 appears on every page with "call" and "text" links, because your form gave the same number for the website and for lead alerts. Please confirm:
+11. **Phone and texts.** The firm's number is now (775) 449-1615. It appears on every page with "call" and "text" links, and it replaced your earlier 407 number everywhere on the site: every page, the header, footer and phone menu, the call buttons, the search engine details, the page descriptions and the picture shown when the site is shared. The Questions page no longer has the question about the 407 number. A search of every file the website serves finds none of the old 407 number left, in any format (with brackets, dashes, dots or spaces, with or without +1, or as plain digits). Please confirm:
     - you are happy to publish this number;
-    - you are happy to receive text messages from website visitors;
-    - you are aware 407 is a Florida area code. Some Reno visitors may find that unusual. The Questions page has a line saying (407) 488-7464 is the right number for the firm. A local 775 number is optional and up to you.
+    - you are happy to receive text messages from website visitors on it.
 12. **Fractional CFO and controller work.** Your bio and both letters mention it, but it is not in the services list on your form. So the site mentions it in your story only and has no separate page for it. Do you want to offer it to new clients in Reno? If yes, we can add a page.
 13. **More recommendation letters.** You mentioned more may arrive. Send them when they do.
 
